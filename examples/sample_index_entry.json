@@ -1,0 +1,12 @@
+{
+  "pk": "3324567890123456789",
+  "collection": "Recipes",
+  "owner_username": "some_creator",
+  "caption": "5-ingredient weeknight pasta 🍝",
+  "taken_at": "2024-03-07T15:30:00+00:00",
+  "permalink": "https://www.instagram.com/reel/Cabc123XYZ/",
+  "media_type": "video",
+  "paths": [
+    "Recipes/some_creator_2024-03-07_Cabc123XYZ.mp4"
+  ]
+}

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Never commit a real Instagram session or archived media
+session.json
+*.session.json
+saved_archive/
